@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "hidhop") (type "KiCad") (uri "${KIPRJMOD}/../lib/hidhop.pretty") (options "") (descr "HID-HOP custom footprints"))
+)
