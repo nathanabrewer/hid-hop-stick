@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "hidhop")(type "KiCad")(uri "${KIPRJMOD}/../lib/hidhop.kicad_sym")(options "")(descr "HID-HOP custom symbols"))
+)
