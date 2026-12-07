@@ -3,7 +3,8 @@
 Open hardware for the HID-HOP stick: a small USB stick with an nRF52840 Bluetooth LE radio
 module and a Microchip ATECC608 secure element, made to run the HID-HOP firmware (a keyboard and
 mouse bridge for a phone, and a FIDO2 security key). The firmware is a separate open-source
-project (Apache-2.0) with its own documentation; the project's site is https://hidhop.dftz.org/.
+project (Apache-2.0) with its own documentation: https://github.com/nathanabrewer/hid-hop-firmware.
+The project's site is https://hidhop.dftz.org/.
 
 This repository holds the board designs only: KiCad schematics and layouts, the project's own
 library parts, generated schematics and renders, and fab files for the board that has been
